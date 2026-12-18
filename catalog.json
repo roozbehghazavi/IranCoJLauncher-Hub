@@ -708,13 +708,13 @@
     {
       "id": "ServerListMod",
       "name": "Server List Mod",
-      "version": "1.5.2.2+pb3d3804c",
+      "version": "1.5.2.3+pb3d3804c",
       "description": "In-game server list through OpenSpy, plus direct join. Replaces CoJ2_x86.dll and engine_x86.dll; uninstalling puts the originals back.",
       "package": {
-        "file": "ServerListMod-1.5.2.2+pb3d3804c.zip",
-        "size": 7091465,
-        "sha256": "f8a038718b81ae5132ed6ac8acf1d673679b8b940498d7a43f1b91666ad86d99",
-        "url": "https://github.com/roozbehghazavi/IranCoJLauncher-Hub/releases/download/mods/ServerListMod-1.5.2.2%2Bpb3d3804c.zip"
+        "file": "ServerListMod-1.5.2.3+pb3d3804c.zip",
+        "size": 7091584,
+        "sha256": "f08745f0350bcb357e4db8b28383d56c84dcf22b01299ba8dfdbd7c0b83a4459",
+        "url": "https://github.com/roozbehghazavi/IranCoJLauncher-Hub/releases/download/mods/ServerListMod-1.5.2.3%2Bpb3d3804c.zip"
       },
       "exclude": [
         "mods.txt"
